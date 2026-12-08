@@ -273,3 +273,4 @@ Full-Stack Developer (Django REST + React + TypeScript)
 
 ## 🪄 License  
 MIT License — free to use for learning, freelancing, or commercial projects.
+updated 2026.12.9
