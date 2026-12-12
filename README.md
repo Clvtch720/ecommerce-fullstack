@@ -1,226 +1,105 @@
+# Full-Stack E-Commerce Platform
+
+A full-stack e-commerce application with a Django REST Framework API and a React/TypeScript storefront. It includes JWT authentication, role-based access, product management, cart and wishlist flows, order tracking, payment integrations, media storage, and API logging.
+
+## Features
+
+- User registration, login, logout, profile, and JWT refresh
+- Customer and administrator roles
+- Product listing, filtering, search, ordering, and pagination
+- Shopping cart and wishlist management
+- Stripe checkout and payment status handling
+- Razorpay checkout support
+- Order confirmation and order history
+- Cloudinary product-image storage
+- Django Admin and OpenAPI/Swagger documentation
+- Frontend error reporting and request logging
+
+## Stack
+
+| Area | Technologies |
+|---|---|
+| Frontend | React 19, TypeScript, Vite, React Router, MUI, Tailwind CSS, Axios, Stripe.js |
+| Backend | Django 5.2, Django REST Framework, Simple JWT, django-filter, drf-spectacular |
+| Data | SQLite for local development; PostgreSQL through `DATABASE_URL` |
+| Services | Stripe, Razorpay, Cloudinary |
+
+## Preview
+
 <p align="center">
-  <b>Full-Stack E-Commerce • Django REST + React + TypeScript • Deployed on Render & Vercel</b>
+  <img src="docs/screenshots/thumbnail_e-commerce_PNG.png" alt="E-commerce application preview" width="700">
 </p>
 
 <p align="center">
-  <!-- Tech Stack -->
-  <img src="https://img.shields.io/badge/Django-5.0-green?logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/DRF-API-red?logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-Build-purple?logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-DB-blue?logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stripe-Payments-626CD9?logo=stripe&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudinary-Media-3448C5?logo=cloudinary&logoColor=white" />
-
-  <!-- Deployment Status -->
-  <img src="https://api.vercel.com/v1/badges/ranjeetks/projects/ecommerce-frontend-rs/deployment-status" />
-  <img src="https://img.shields.io/website?url=https://ecommerce-backend-44e1.onrender.com&label=Backend%20API&logo=render&logoColor=white" />
-
-  <!-- License -->
-  <img src="https://img.shields.io/badge/License-MIT-yellow" />
+  <img src="docs/screenshots/product-list.png" alt="Product listing" width="270">
+  <img src="docs/screenshots/cart.png" alt="Shopping cart" width="270">
+  <img src="docs/screenshots/checkout.png" alt="Checkout" width="270">
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/thumbnail_e-commerce-react-django.jpg" width="600" alt="Project Thumbnail"/>
-</p>
+## Repository Structure
 
-# 🛍️ Full-Stack E-Commerce Platform  
-**Django REST Framework + React + TypeScript + PostgreSQL + Cloudinary + Stripe**
-
-A complete **production-grade e-commerce system** built using modern technologies and deployed on **Render + Vercel**.  
-Designed for **freelancing**, **portfolio showcase**, and **real-world commercial use**.
-
----
-
-## 🌍 Live Demo Links
-
-| Service | URL |
-|--------|------|
-| 🖥️ Frontend | **https://ecommerce-frontend-rs.vercel.app** |
-| ⚙️ Backend API | **https://ecommerce-backend-44e1.onrender.com** |
-| 📘 Swagger Docs | **https://ecommerce-backend-44e1.onrender.com/api/schema/swagger-ui/** |
-| ☁️ Cloudinary Media | https://cloudinary.com |
-
----
-## 🌟 Project Preview
-
-<div align="center">
-
-### 🖼️ Modern & Clean UI — Built for Freelancing & Real Clients
-
-<table>
-<tr>
-<td align="center"><img src="docs/screenshots/product-list.png" width="450"/><br/><b>Product Catalog</b></td>
-<td align="center"><img src="docs/screenshots/cart.png" width="450"/><br/><b>User Cart</b></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screenshots/checkout.png" width="450"/><br/><b>Stripe Checkout</b></td>
-<td align="center"><img src="docs/screenshots/my-orders.png" width="450"/><br/><b>Order History</b></td>
-</tr>
-</table>
-
-</div>
-
----
-## 🧩 Project Highlights
-
-✔ Fully functional **E-commerce workflow**  
-✔ Authentication (Signup / Login / JWT Refresh)  
-✔ Product Catalog + Search + Pagination  
-✔ Wishlist & Cart (per user)  
-✔ Checkout + Stripe Payment  
-✔ Order creation + Webhook-based **Paid** status update  
-✔ Cloudinary-based media storage  
-✔ Fully deployed on **Vercel + Render**  
-✔ Clean folder structure + professional documentation  
-
----
-## 💼 Why This Project Is Valuable
-
-- Shows real-world **full-stack architecture**
-- Includes **payment gateway**, the most in-demand client feature
-- Implements clean **REST API design**
-- Proves experience with **deployment pipelines**
-- Perfect reference for future freelance e-commerce clients
-- Uses modern UI + best practices in React + TS
-
----
-## ✔️ Feature Checklist
-
-### 👤 User Features
-- Signup, Login, Logout (JWT)
-- JWT Refresh with Axios interceptor
-- View products & search
-- Add to cart / wishlist
-- Checkout via Stripe
-- View past orders
-- Update profile
-
-### 🛒 Store Features
-- Cloudinary image upload
-- Product filters + pagination
-- Stock management
-- Product detail page
-
-### 🧾 Admin Features
-- Add/edit/delete products
-- Upload product images
-- View all orders
----
-
-## 🧠 Tech Stack
-
-### **Backend**
-- Django 5  
-- Django REST Framework  
-- PostgreSQL  
-- SimpleJWT  
-- Cloudinary Storage  
-- Stripe Payments  
-- drf-spectacular (Swagger)
-
-### **Frontend**
-- React 18  
-- TypeScript  
-- Vite  
-- Bootstrap 5  
-- Tailwind CSS  
-- Axios  
-- React Router v6  
-
-### **Deployment**
-- Render (Backend)  
-- Vercel (Frontend)  
-- Cloudinary (Media)
-
----
-## 📦 Folder Structure
-
-```
-ecommerce-fullstack-app/
-│
-├── backend/                 # Django REST API
-│   ├── apps/                # users, catalog, cart, orders, payments
-│   ├── config/              # settings, urls, wsgi
-│   ├── core/                # middleware, utils, logger
-│   └── README.md
-│
-├── frontend/                # React + TypeScript app
-│   ├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── services/
-│   └── README.md
-│
+```text
+ecommerce-fullstack/
+├── backend/       # Django REST API
+├── frontend/      # React and TypeScript client
 └── docs/
     └── screenshots/
-        ├── home.png
-        ├── product-list.png
-        ├── product-detail.png
-        ├── cart.png
-        ├── wishlist.png
-        ├── checkout.png
-        ├── order-success.png
-        ├── admin-upload.png
-        └── swagger.png
 ```
 
----
-## 🧩 Architecture Diagram
+## Local Development
 
-### 🌙 Light Theme:
+### Prerequisites
 
-![Architecture](docs/architecture_light.png)
+- Python 3.10 or newer
+- Node.js 20 or newer
+- npm
 
-```
-React + TypeScript (Vercel)
-        |
-        | REST API Calls (Axios)
-        v
-Django REST API (Render)
-        |
-        | ORM Queries
-        v
-PostgreSQL (Render DB)
-        |
-        | Media Uploads
-        v
-Cloudinary Storage
-        |
-        | Payment Events
-        v
-Stripe Checkout + Webhooks
-```
-
----
-## 🔐 Authentication Flow (JWT)
-
-- User Signup → `/api/auth/signup/`  
-- Login → `/api/auth/token/`  
-- Refresh Token → `/api/auth/token/refresh/`  
-- `axios interceptor` handles token refresh automatically.
-
----
-
-## 🚀 Quick Start
-
-1. **Clone repository**
-```bash
-git clone https://github.com/ranjeetks/ecommerce-fullstack-app.git
-```
-2. **Backend setup**
+### Backend
 
 ```bash
 cd backend
-python -m venv venv
-venv\Scripts\activate
+python -m venv .venv
+source .venv/bin/activate
+# Windows: .venv\Scripts\activate
+
 pip install -r requirements.txt
 python manage.py migrate
 python manage.py runserver
 ```
----
-3. **Frontend setup**
+
+The API uses SQLite when `DATABASE_URL` is not set.
+
+Create `backend/.env` from the variables below:
+
+```dotenv
+ENV=DEV
+DEBUG=True
+SECRET_KEY=replace-with-a-long-random-secret
+DATABASE_URL=
+ALLOWED_HOSTS=localhost,127.0.0.1
+CORS_ALLOWED_ORIGINS=http://localhost:5173
+CSRF_TRUSTED_ORIGINS=http://localhost:5173
+
+STRIPE_SECRET_KEY=
+STRIPE_WEBHOOK_SECRET=
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+
+LOGGING_ENABLED=true
+LOG_LEVEL=INFO
+FRONTEND_LOGS_ENABLED=true
+```
+
+API documentation is available at:
+
+- `/api/schema/swagger-ui/`
+- `/api/schema/redoc/`
+
+### Frontend
 
 ```bash
 cd frontend
@@ -228,49 +107,46 @@ npm install
 npm run dev
 ```
 
----
+Create `frontend/.env`:
 
-## 🔧 Environment Variables
-
-### **Backend (`.env`)**
-```
-DEBUG=True
-DATABASE_URL=postgres://...
-CLOUDINARY_CLOUD_NAME=...
-CLOUDINARY_API_KEY=...
-CLOUDINARY_API_SECRET=...
-STRIPE_SECRET_KEY=...
-STRIPE_WEBHOOK_SECRET=...
-ALLOWED_HOSTS=localhost,127.0.0.1
-CORS_ALLOWED_ORIGINS=http://localhost:5173
+```dotenv
+VITE_API_BASE_URL=http://127.0.0.1:8000
+VITE_API_URL=http://127.0.0.1:8000
+VITE_STRIPE_PUBLISHABLE_KEY=
+VITE_RAZORPAY_KEY_ID=
+VITE_LOGGING_ENABLED=false
+VITE_LOG_LEVEL=info
+VITE_FRONTEND_LOG_SAMPLE_RATE=1
+VITE_APP_VERSION=development
 ```
 
-### **Frontend (`.env`)**
+The default Vite development URL is `http://localhost:5173`.
+
+## Production Build
+
+```bash
+cd frontend
+npm run build
 ```
-VITE_API_BASE_URL=https://ecommerce-backend-44e1.onrender.com
-VITE_STRIPE_PUBLISHABLE_KEY=pk_test_xxxxx
+
+The backend can be served with:
+
+```bash
+cd backend
+gunicorn config.wsgi:application
 ```
 
----
+Set `ENV=PROD`, `DEBUG=False`, `SECRET_KEY`, `DATABASE_URL`, allowed hosts, CORS origins, payment credentials, and Cloudinary credentials through the deployment environment.
 
-## 🧩 Git Workflow (Professional Branching Model)
+## API Modules
 
-flowchart LR
-    A[staging branch<br/>Daily development] -->|Merge when stable| B[main branch<br/>Production-ready]
-    B -->|Auto Deploy| C[Vercel Frontend]
-    B -->|Auto Deploy| D[Render Backend]
-    A --> E[feature branches optional]
-
----
-
-## 👨‍💻 Author  
-**Ranjeet Singh**  
-Full-Stack Developer (Django REST + React + TypeScript)   
-🔗 GitHub: https://github.com/ranjeetks
-🔗 LinkedIn:
-
----
-
-## 🪄 License  
-MIT License — free to use for learning, freelancing, or commercial projects.
-updated 2026.12.9
+| Module | Base route |
+|---|---|
+| Authentication | `/api/auth/` |
+| Roles | `/api/roles/` |
+| Products | `/api/products/` |
+| Cart | `/api/cart/` |
+| Wishlist | `/api/wishlist/` |
+| Orders | `/api/orders/` |
+| Payments | `/api/stripe/` |
+| Frontend logs | `/api/frontend_logs/` |
